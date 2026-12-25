@@ -6,10 +6,9 @@
   <img src="Tony.gif" alt="Banner" style="width:100%; height:300px; object-fit:cover;" />
 </div>
 <h3 align="center">
-  Young, learning by building and solving real problems.
- <br>Working across robotics, software, and AI-driven systems.
- <br>Balancing engineering with entrepreneurship at Horigence.
- <br>Inspired by Tony Stark’s engineering, Elon Musk’s scale obsession, and Steve Jobs’ vision.
+ <br> Yo, welcome to my garage
+ <br>I'm Working across robotics, games, software, and AI-driven systems
+ <br>Inspired by Tony Stark’s engineering, Elon Musk’s scale obsession, and Steve Jobs’ vision
 </h3>
 
 <br><br>
